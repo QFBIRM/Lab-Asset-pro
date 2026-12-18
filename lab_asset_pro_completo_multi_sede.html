@@ -511,9 +511,17 @@
     import { getAuth, signInAnonymously, signInWithCustomToken } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
     import { getFirestore, doc, setDoc, deleteDoc, onSnapshot, collection } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
 
-    const appId = typeof __app_id !== 'undefined' ? __app_id : 'labasset-cocei-prod';
-    const firebaseConfig = typeof __firebase_config !== 'undefined' ? JSON.parse(__firebase_config) : null;
-    const initialAuthToken = typeof __initial_auth_token !== 'undefined' ? __initial_auth_token : null;
+    const appId = 'labasset-cocei-prod';
+    const initialAuthToken = null;
+    const firebaseConfig = {
+  apiKey: "AIzaSyCSpDEn89EGeIeSc-JoSCoNzc8pmQQaVuk",
+  authDomain: "lab-asset-pro.firebaseapp.com",
+  projectId: "lab-asset-pro",
+  storageBucket: "lab-asset-pro.firebasestorage.app",
+  messagingSenderId: "209108847603",
+  appId: "1:209108847603:web:aba490cd47c0bb52b16086",
+  measurementId: "G-MFGJMLH0TB"
+};
     const SESSION_KEY = 'labasset_pro_session_v2';
 
     const QC_ANALYTES = ['glucosa', 'urea', 'creatinina', 'acidoUrico', 'colesterol', 'trigliceridos'];
